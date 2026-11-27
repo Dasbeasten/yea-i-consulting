@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/consent.js" defer></script>
+<meta charset="UTF-8">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/chrome.css">
+<title>AI and Your Clients: When to Tell Them and What to Say | Yea I Consulting</title>
+<meta name="description" content="Should you tell clients you use AI? What the research says about disclosure and trust, when to tell clients, sample wording for your terms, and what you can keep to yourself.">
+<link rel="canonical" href="https://yea-i.com/insights/telling-clients-you-use-ai">
+<style>
+:root{
+  --ink:#2E4A3A; --ink-d:#1D3025; --teal:#2A6B5C; --teal-m:#2A6B5C; --vivid:#D4896A; --teal-l:#D4896A;
+  --coral:#C4714A; --coral-l:#D4896A; --coral-pale:#F7EDE6; --link:#2A6B5C;
+  --cream:#FAF7F2; --sand:#E8E0D0; --sand-d:#D0C4B0;
+  --stone:#3A3A35; --muted:#6B6B62; --offwhite:#FFFDF9; --mint:#EAF0EC;
+  --serif:'Playfair Display',Lora,Georgia,serif;--sans:'DM Sans','Trebuchet MS',sans-serif;
+  --W:720px;--nav:0px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.7;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;font-family:var(--sans);border:none;background:none}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.26;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.08'/%3E%3C/svg%3E");background-size:200px}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--nav);
+  display:flex;align-items:center;justify-content:space-between;padding:0 5%;
+  background:rgba(29,48,37,.97);backdrop-filter:blur(10px);
+  box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav-logo{height:30px;width:auto;display:block;opacity:.9}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nl{font-size:.77rem;font-weight:500;color:rgba(255,255,255,.52);padding:7px 12px;border-radius:5px;transition:color .2s,background .2s}
+.nl:hover{color:white;background:rgba(255,255,255,.08)}
+.npill{margin-left:10px;padding:8px 18px;background:var(--vivid);color:var(--ink);font-size:.76rem;font-weight:600;border-radius:20px;transition:background .2s,transform .2s}
+.npill:hover{background:var(--teal-l);transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;padding:6px}
+.burger span{width:20px;height:1.5px;background:rgba(255,255,255,.6);border-radius:2px}
+
+/* ARTICLE HERO */
+.art-hero{background:var(--ink-d);padding:80px 5% 0;margin-top:var(--nav);position:relative;overflow:hidden}
+.art-hero-topo{position:absolute;inset:0;background-size:cover;opacity:.04;pointer-events:none}
+.art-hero-inner{max-width:var(--W);margin:0 auto;padding-bottom:48px;position:relative;z-index:1}
+.art-back{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:500;
+  color:rgba(201,211,204,.6);margin-bottom:24px;transition:color .2s}
+.art-back:hover{color:rgba(201,211,204,.9)}
+.art-back::before{content:'←';font-size:.8rem}
+.art-kicker{font-size:.63rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--coral-l);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.art-kicker::before{content:'◆';font-size:.44rem;color:rgba(212,137,106,.45)}
+.art-h1{font-family:var(--serif);font-size:clamp(1.9rem,4vw,3rem);font-weight:700;
+  color:white;line-height:1.15;margin-bottom:16px}
+.art-standfirst{font-size:1.05rem;color:rgba(250,247,242,.8);line-height:1.72;
+  margin-bottom:24px;font-weight:300;max-width:620px}
+.art-byline{display:flex;align-items:center;gap:16px;padding-top:20px;
+  border-top:1px solid rgba(255,255,255,.08)}
+.art-byline-name{font-size:.83rem;font-weight:600;color:white}
+.art-byline-meta{font-size:.76rem;color:rgba(201,211,204,.55)}
+.art-byline-dot{color:rgba(201,211,204,.3)}
+
+/* ARTICLE BODY */
+.art-body{max-width:var(--W);margin:0 auto;padding:60px 5% 80px}
+.art-body p{font-size:1rem;color:var(--stone);line-height:1.84;margin-bottom:20px}
+.art-body p:last-child{margin-bottom:0}
+.art-body h2{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--ink);
+  line-height:1.25;margin:44px 0 14px;scroll-margin-top:90px}
+.art-body h3{font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--ink);
+  margin:32px 0 10px;line-height:1.3}
+.art-body strong{font-weight:600;color:var(--ink)}
+.art-body ul,.art-body ol{margin:6px 0 20px;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.art-body ul li{display:flex;align-items:flex-start;gap:10px;font-size:.96rem;color:var(--stone);line-height:1.7}
+.art-body ul li::before{content:'→';color:var(--link);font-weight:700;flex-shrink:0;margin-top:3px;font-size:.82rem}
+.art-body ol{counter-reset:ol}
+.art-body ol li{counter-increment:ol;display:flex;align-items:flex-start;gap:10px;font-size:.96rem;color:var(--stone);line-height:1.7}
+.art-body ol li::before{content:counter(ol)'.';color:var(--link);font-weight:700;flex-shrink:0;min-width:16px}
+
+/* Callout boxes */
+.callout{margin:28px 0;padding:18px 22px;border-radius:0 8px 8px 0;border-left:3px solid var(--teal-m);background:var(--mint)}
+.callout-label{font-size:.62rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal-m);margin-bottom:7px}
+.callout p{font-size:.9rem;color:var(--ink);line-height:1.7;margin-bottom:0}
+.callout.warn{border-left-color:var(--coral);background:var(--coral-pale)}
+.callout.warn .callout-label{color:var(--link)}
+.callout.warn p{color:var(--ink)}
+
+/* Divider */
+.art-divider{text-align:center;margin:36px 0;color:var(--sand-d);letter-spacing:.3em;font-size:.7rem}
+
+/* Article CTA */
+.art-cta{background:var(--ink);border-radius:12px;padding:32px 36px;margin:44px 0}
+.art-cta-label{font-size:.62rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--coral-l);margin-bottom:10px;opacity:.8}
+.art-cta h3{font-family:var(--serif);font-size:1.35rem;font-weight:700;color:white;margin-bottom:10px;line-height:1.25}
+.art-cta p{font-size:.88rem;color:rgba(250,247,242,.72);line-height:1.65;margin-bottom:20px}
+.art-cta a{display:inline-flex;align-items:center;gap:7px;padding:12px 24px;background:var(--vivid);
+  color:var(--ink);font-size:.84rem;font-weight:600;border-radius:24px;transition:all .25s}
+.art-cta a:hover{background:var(--teal-l);transform:translateY(-1px)}
+
+/* Related articles */
+.related{background:var(--offwhite);padding:56px 5%;border-top:1px solid var(--sand)}
+.related-inner{max-width:var(--W);margin:0 auto}
+.related-label{font-size:.63rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--link);margin-bottom:28px;display:flex;align-items:center;gap:7px}
+.related-label::before{content:'◆';font-size:.44rem;color:var(--coral-l)}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--sand-d)}
+.rel-art{background:var(--offwhite);padding:22px;display:flex;flex-direction:column;transition:background .2s}
+.rel-art:hover{background:var(--cream)}
+.rel-tag{font-size:.61rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--teal-m);margin-bottom:9px}
+.rel-title{font-family:var(--serif);font-size:.95rem;font-weight:600;color:var(--ink);line-height:1.38;margin-bottom:8px;flex:1}
+.rel-read{font-size:.73rem;font-weight:600;color:var(--link);display:flex;align-items:center;gap:4px;margin-top:auto;transition:gap .2s}
+.rel-art:hover .rel-read{gap:8px}
+
+/* FOOTER */
+footer{background:var(--ink-d);padding:48px 5% 28px}
+.ft-inner{max-width:1140px;margin:0 auto}
+.ft-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:20px}
+.flogo{height:26px;opacity:.75;margin-bottom:8px;display:block}
+.fbtag{font-size:.77rem;color:rgba(201,211,204,.46);font-style:italic;font-family:var(--serif);margin-bottom:12px;line-height:1.5}
+.fct{font-size:.61rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--coral-l);margin-bottom:11px;opacity:.76}
+.flnks{display:flex;flex-direction:column;gap:6px}
+.flnk{font-size:.78rem;color:rgba(255,255,255,.35);transition:color .2s}
+.flnk:hover{color:rgba(255,255,255,.7)}
+.fbot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.fcopy{font-size:.7rem;color:rgba(255,255,255,.18)}
+.fleg{display:flex;gap:14px}
+.fleg a{font-size:.7rem;color:rgba(255,255,255,.18);transition:color .2s}
+.fleg a:hover{color:rgba(255,255,255,.5)}
+
+/* Progress bar */
+.progress-bar{position:fixed;top:var(--nav);left:0;height:2px;background:var(--coral);z-index:199;transition:width .1s linear;width:0%}
+
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav-links.open{display:flex;flex-direction:column;position:fixed;inset:0;top:var(--nav);background:rgba(29,48,37,.98);backdrop-filter:blur(12px);padding:24px 5%;gap:4px;z-index:198}
+  .nl{font-size:.93rem;padding:11px 13px;border-radius:7px}
+  .npill{display:none}
+  .burger{display:flex}
+  .art-h1{font-size:clamp(1.7rem,7vw,2.4rem)}
+  .related-grid{grid-template-columns:1fr}
+  .ft-top{grid-template-columns:1fr 1fr;gap:20px}
+  .art-cta{padding:24px}
+}
+@media(max-width:480px){
+  .ft-top{grid-template-columns:1fr}
+}
+</style>
+<link rel="stylesheet" href="/css/article.css">
+</head>
+<body>
+<div id="progress-bar" style="position:fixed;top:0;left:0;height:3px;background:var(--coral);width:0;z-index:300;transition:width .1s"></div>
+
+<div class="site-nav-bar">
+<nav class="site-nav" id="nav" aria-label="Main">
+  <a href="/" class="logo" aria-label="Yea I Consulting home"><img src="/images/logo-black.png" alt="Yea I Consulting" width="95" height="52"></a>
+  <div class="links">
+    <a href="/#services">Services</a>
+    <a href="/#diagnostic">Diagnostic</a>
+    <a href="/#about">About</a>
+    <a href="/#insights">Insights</a>
+    <a href="/#case-studies">Case studies</a>
+    <a href="/#contact">Contact</a>
+  </div>
+  <a href="/#diagnostic" class="nav-cta">Free diagnostic</a>
+</nav>
+</div>
+
+<div class="art-hero">
+  <div class="art-hero-inner">
+    <a href="/insights.html" class="art-back">Back to Insights</a>
+    <div class="art-kicker">People &amp; Culture &nbsp;&middot;&nbsp; 6 min read</div>
+    <h1 class="art-h1">AI and your clients: when to tell them, what to say, and what to keep quiet about</h1>
+    <p class="art-standfirst">Your clients probably assume you use AI already. They want to know where, and who checks the work. A practical guide to the conversation most firms haven't had yet.</p>
+    <div class="art-byline">
+      <span class="art-byline-name">Justin Yeaman</span>
+      <span class="art-byline-dot">·</span>
+      <span class="art-byline-meta">Yea I Consulting</span>
+      <span class="art-byline-dot">·</span>
+      <span class="art-byline-meta">November 2026</span>
+    </div>
+  </div>
+</div>
+
+<main class="art-body">
+
+  <p><a href="https://fortune.com/2025/10/07/deloitte-ai-australia-government-report-hallucinations-technology-290000-refund/" target="_blank" rel="noopener">In October 2025 Deloitte agreed to refund part of the AU$440,000</a> it was paid for a report to the Australian government, after an academic found references to papers that didn't exist and a made-up quote from a federal court judgment. The corrected version added a note in the appendix saying generative AI had been used.</p>
+
+  <p>So the client learned about the AI from someone else, after the mistakes, which is the worst possible order for that news to arrive in.</p>
+
+  <p>Smaller firms are having the same argument internally. <a href="https://karbonhq.com/resources/client-trust-report-2026-karbon/" target="_blank" rel="noopener">When Karbon surveyed 350 US small business owners</a> about their accountants in July 2026, 89% wanted at least some transparency about how AI was used on their work, and 57% wanted full transparency. It's a US sample and one profession, but I'd be surprised if UK clients of agencies, consultancies or engineering firms felt very differently.</p>
+
+  <h2>Does telling clients cost you trust?</h2>
+
+  <p>The awkward answer is yes, a little. <a href="https://news.arizona.edu/news/disclosing-ai-use-can-backfire-research-shows" target="_blank" rel="noopener">Researchers at the University of Arizona</a> ran 13 experiments with more than 5,000 people and found that disclosing AI use lowered trust each time, even when people said AI was only used for proofreading or that a human had reviewed the output.</p>
+
+  <p>The same research found something worse than telling, which was being found out. Trust dropped further when somebody else exposed the AI use.</p>
+
+  <p>That leaves you choosing between a small cost now, by telling them, and a bigger one later if they hear it from someone else. I'd take the small one.</p>
+
+  <h2>When should you tell them?</h2>
+
+  <p>In <a href="/insights/ai-policy-for-smes.html">my piece on AI policy</a>, I suggested a simple line: if AI did the thinking, disclose it, and if AI did the typing, you don't need to. In practice that splits into two kinds of telling.</p>
+
+  <p>Tell them once, up front, in your terms or engagement letter, the kinds of work you use AI for and who checks everything before it reaches them. That covers the routine drafting, meeting notes and first passes at a spreadsheet, without a label on every document.</p>
+
+  <p>Tell them specifically when AI has shaped the answer, an analysis, a recommendation or a set of figures they'll make decisions on. That's the part they're paying for your judgement on, so they should know where AI came in.</p>
+
+  <p>And if a client asks whether you used AI on something, tell them straight. Hedge, and you've turned a routine question into a trust problem.</p>
+
+  <p>For what it's worth, I use AI to help with my posts, proposals, reports and case studies, and I'm happy to say so. I write my one-to-one emails myself, because that's where a client should be hearing from me rather than from a tool.</p>
+
+  <h2>What do you say?</h2>
+
+  <p>Two or three sentences in your terms will do it. Something like this, adjusted so it matches what you do:</p>
+
+  <blockquote class="pull-quote">"We use AI tools to help with drafting, research and analysis. Every piece of work is checked and signed off by a named member of our team before it reaches you, and we don't put your confidential information into any tool that keeps it or trains on it."</blockquote>
+
+  <p>Only make that last promise if it's true. <a href="/case-studies/turning-decades-of-design-data-into-a-commercial-engine.html">The plan we put together for a specialist engineering firm</a> required a zero-retention agreement from every vendor handling client project data, and a sign-off from the right qualified person on anything AI-assisted before it left the business. Both are worth having in place before you put them in writing.</p>
+
+  <div class="callout">
+    <div class="callout-label">The question behind the question</div>
+    <p>When a client asks whether you used AI, they're rarely asking about software. They want to know whether someone checked the work and whether their information is safe, and if you can answer both, the tool question tends to look after itself.</p>
+  </div>
+
+  <h2>What can you keep quiet about?</h2>
+
+  <p>Your method, for one. The prompts, workflows and templates you've built are part of what clients pay for, and you don't owe anyone a tour of your kitchen.</p>
+
+  <p>Tool names on every deliverable, for another. Name the tools in your terms if a client wants them, but a footnote on every email saying it was drafted with Copilot tells them nothing useful and, going by the research above, makes the work look cheaper than it is.</p>
+
+  <p>A mistake AI made in their work is the exception. Tell them, fix it and explain what you've changed so it doesn't happen again, which is the conversation Deloitte ended up having in public.</p>
+
+  <h2>What should I do before the next client asks?</h2>
+
+  <ol>
+
+    <li>Decide where your line sits between AI doing the thinking and AI doing the typing.</li>
+
+    <li>Add two or three sentences to your terms or engagement letter.</li>
+
+    <li>Name who signs off AI-assisted work.</li>
+
+    <li>Brief your team so everyone gives the same answer when asked.</li>
+
+  </ol>
+
+  <p>Sooner or later a client will ask, and it's a much easier conversation when you've already decided the answer.</p>
+
+  <div class="art-cta">
+    <div class="art-cta-label">Found this useful?</div>
+    <h3>Find out where your team's time is going</h3>
+    <p>Where's the time going? is our free diagnostic. It asks ten questions about where your team's week goes, client work included, so you can see where AI could help and where a person needs to stay in charge. It takes around five minutes and you'll hear back within one working day.</p>
+    <a href="/diagnostic.html">Take the diagnostic</a>
+  </div>
+
+</main>
+
+<section class="related">
+  <div class="related-inner">
+    <div class="related-label">More from the insights hub</div>
+    <div class="related-grid">
+      <a href="/insights/ai-policy-for-smes.html" class="rel-art">
+        <div class="rel-tag">Strategy &amp; Planning</div>
+        <div class="rel-title">The AI policy your business needs but probably doesn't have.</div>
+        <span class="rel-read">Read</span>
+      </a>
+      <a href="/insights/talking-to-your-team-about-ai.html" class="rel-art">
+        <div class="rel-tag">People &amp; Culture</div>
+        <div class="rel-title">How to talk to your team about AI without causing panic.</div>
+        <span class="rel-read">Read</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="inner wrap">
+    <div class="cols">
+      <div class="brand">
+        <img src="/images/logo-white.png" alt="Yea I Consulting" width="87" height="48">
+        <p>Practical AI strategy for growing businesses.</p>
+        <a href="mailto:justin@yea-i.com">justin@yea-i.com</a>
+      </div>
+      <nav aria-label="Services">
+        <div class="col-title">Services</div>
+        <a href="/#services">Free workflow diagnostic</a>
+        <a href="/#services">AI Snapshot Report</a>
+        <a href="/#services">Full AI Strategy Report</a>
+        <a href="/#services">Implementation &amp; Advisory</a>
+        <a href="/#services">AI Literacy Workshops</a>
+      </nav>
+      <nav aria-label="Resources">
+        <div class="col-title">Resources</div>
+        <a href="/diagnostic.html">Free Diagnostic</a>
+        <a href="/insights.html">Insights</a>
+        <a href="/case-studies.html">Case studies</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <nav aria-label="Connect">
+        <div class="col-title">Connect</div>
+        <a href="https://linkedin.com/in/justinyeaman" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://calendly.com/justin-yea-i" target="_blank" rel="noopener">Book a call</a>
+        <a href="mailto:justin@yea-i.com">Email us</a>
+      </nav>
+    </div>
+    <div class="bottom">
+      <p>&copy; 2026 Yea I Consulting. All rights reserved.</p>
+      <div class="legal"><a href="/privacy.html">Privacy Policy</a><a href="/cookies.html">Cookie Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const burger=document.getElementById('burger'),nl=document.getElementById('nav-links');
+if(burger)burger.addEventListener('click',()=>{const o=nl.classList.toggle('open');burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
+if(nl)nl.querySelectorAll('a').forEach(l=>l.addEventListener('click',()=>{nl.classList.remove('open');if(burger)burger.setAttribute('aria-expanded',false);document.body.style.overflow=''}));
+const bar=document.getElementById('progress-bar');
+if(bar){window.addEventListener('scroll',()=>{const el=document.documentElement;const pct=(el.scrollTop)/(el.scrollHeight-el.clientHeight)*100;bar.style.width=pct+'%'},{passive:true});}
+</script>
+</body>
+</html>
