@@ -142,6 +142,16 @@
   to = "/insights/ai-marketing-approval-bottleneck.html"
   status = 200
 
+[[redirects]]
+  from = "/insights/what-are-ai-agents"
+  to = "/insights/what-are-ai-agents.html"
+  status = 200
+
+[[redirects]]
+  from = "/insights/telling-clients-you-use-ai"
+  to = "/insights/telling-clients-you-use-ai.html"
+  status = 200
+
 # 404 fallback
 [[redirects]]
   from = "/*"
