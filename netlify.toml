@@ -152,6 +152,11 @@
   to = "/insights/telling-clients-you-use-ai.html"
   status = 200
 
+[[redirects]]
+  from = "/insights/when-ai-starts-working"
+  to = "/insights/when-ai-starts-working.html"
+  status = 200
+
 # 404 fallback
 [[redirects]]
   from = "/*"
